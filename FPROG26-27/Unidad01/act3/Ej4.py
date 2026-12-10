@@ -1,0 +1,5 @@
+caracter = input("¿Que caracter quieres usar?:")
+bases  = input("Largo de base:")
+print(str(caracter)*int(bases))
+print(caracter, "        ", caracter, "\n" ,caracter,"        ",caracter, "\n", caracter, "        ", caracter, sep="", )
+print(str(caracter)*int(bases))

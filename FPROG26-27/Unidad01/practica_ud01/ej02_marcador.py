@@ -1,0 +1,16 @@
+#Un marcador de futbol, hecho por Pablo el 22/10/2026
+Local = input("¿Cual es el equipo local?:")
+Goles =input("¿cuantos goles llevan?")
+Visitante = input("¿Contra quien se enfrenta?:")
+Goles_Vist = input("¿Cuantos goles llevan los visitante?:")
+
+print("Equipo local:", Local)
+print("Goles del equipo local:", Goles)
+print("Equipo visitante:", Visitante)
+print("Goles del equipo visitante:", Goles_Vist)
+print("="*20)
+print(Local, Goles, "-",Goles_Vist, Visitante)
+print("="*20)
+print("Marcador:", end=" ")
+print(Goles,"-",Goles_Vist, sep="")
+print("="*20)

@@ -1,0 +1,12 @@
+#Programa para saber la version de un programa, escrito por Pablo el 29/10/2026
+Version = input ("Version mayor: ")
+Revision = input ("Revisión menor: ")
+Parche = input ("Parche: ")
+print ("Version ",end="")
+print (Version,Revision,Parche, sep=".", end="\n")
+print ("Etiqueta de Git v",end="")
+print (Version,Revision,Parche, sep=".", end="\n")
+print ("Largo ", end="")
+print ("Version",Version,sep=" ", end=", ")
+print ("revisión",Revision,sep=" ", end=", ")
+print ("Version",Parche,sep=" ")
